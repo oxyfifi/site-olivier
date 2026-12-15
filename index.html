@@ -3,18 +3,154 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NovaIT · Infogérance, Réseaux &amp; Cybersécurité B2B en Corse</title>
-  <meta name="description" content="Maintenance informatique B2B, administration systèmes & réseaux, sauvegardes 3-2-1 et cybersécurité pour TPE, PME et cabinets en Corse (Ajaccio, Bastia, Corte). Audit de parc gratuit.">
-  <link rel="icon" type="image/webp" href="logo-transparent.webp">
+  <title>NovaIT · Maintenance Informatique, Infogérance &amp; Cybersécurité Entreprise en Corse (Ajaccio, Bastia)</title>
+  <meta name="description" content="Prestataire d'infogérance et maintenance informatique B2B en Corse (Ajaccio, Bastia, Corte). Supervision parc 24/7, réseaux VLAN/VPN, NAS Synology, sauvegardes 3-2-1 et cybersécurité pour TPE, PME et cabinets. Pré-audit gratuit.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0f2624">
+  <link rel="canonical" href="https://novait.fr/">
+
+  <!-- Nouveau Logo Vectoriel & Favicons -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="512x512" href="logo-512.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+  <!-- Open Graph (LinkedIn, WhatsApp, SMS, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="NovaIT">
+  <meta property="og:url" content="https://novait.fr/">
+  <meta property="og:title" content="NovaIT · Infogérance, Réseaux &amp; Cybersécurité B2B en Corse">
+  <meta property="og:description" content="Maintenance proactive de parcs informatiques, sauvegardes 3-2-1 chiffrées, réseaux VLAN/Wi-Fi Pro et support réactif pour TPE et cabinets en Corse.">
+  <meta property="og:image" content="https://novait.fr/og-novait.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NovaIT — Infogérance, Réseaux et Cybersécurité B2B en Corse">
+
+  <!-- Twitter / X Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NovaIT · Infogérance, Réseaux &amp; Cybersécurité B2B en Corse">
+  <meta name="twitter:description" content="Maintenance proactive de parcs informatiques, sauvegardes 3-2-1 et sécurité réseau pour entreprises en Corse. Pré-audit offert.">
+  <meta name="twitter:image" content="https://novait.fr/og-novait.png">
+
   <link rel="stylesheet" href="style.css">
+
+  <!-- Données structurées Google SEO Local (Schema.org ProfessionalService + FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["ProfessionalService", "ComputerStore"],
+        "@id": "https://novait.fr/#organization",
+        "name": "NovaIT",
+        "legalName": "Cesari Olivier - NovaIT",
+        "url": "https://novait.fr/",
+        "logo": "https://novait.fr/logo-512.png",
+        "image": "https://novait.fr/og-novait.png",
+        "description": "Infogérance, maintenance de parcs informatiques B2B, administration systèmes et réseaux (VLAN, VPN, NAS Synology, Proxmox) et cybersécurité pour TPE, PME et professions libérales en Corse.",
+        "telephone": "+33659416440",
+        "email": "contact@novait.fr",
+        "taxID": "100365444",
+        "priceRange": "€€",
+        "areaServed": [
+          { "@type": "AdministrativeArea", "name": "Corse" },
+          { "@type": "City", "name": "Ajaccio" },
+          { "@type": "City", "name": "Bastia" },
+          { "@type": "City", "name": "Corte" },
+          { "@type": "City", "name": "Porto-Vecchio" }
+        ],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "08:30",
+            "closes": "18:00"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Contrats de maintenance informatique & Prestations B2B",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Contrat Essentiel Parc B2B",
+              "price": "29.00",
+              "priceCurrency": "EUR",
+              "description": "Supervision proactive 24/7, mises à jour automatisées, gestion antivirus/pare-feu et inventaire GLPI par poste et par mois."
+            },
+            {
+              "@type": "Offer",
+              "name": "Contrat Sérénité Pro B2B",
+              "price": "49.00",
+              "priceCurrency": "EUR",
+              "description": "Maintenance préventive, support utilisateurs illimité à distance (SLA < 4h) et sauvegardes des postes par mois."
+            },
+            {
+              "@type": "Offer",
+              "name": "Option Infrastructure Serveur / NAS / Réseau",
+              "price": "89.00",
+              "priceCurrency": "EUR",
+              "description": "Administration serveurs, NAS Synology, sauvegardes 3-2-1, pare-feu UTM et monitoring SIEM par mois."
+            },
+            {
+              "@type": "Offer",
+              "name": "Audit Infrastructure & Cybersécurité TPE",
+              "price": "390.00",
+              "priceCurrency": "EUR",
+              "description": "Cartographie réseau, analyse des vulnérabilités, contrôle des sauvegardes et plan d'action priorisé."
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://novait.fr/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Y a-t-il un engagement de longue durée sur les contrats de maintenance ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. Contrairement aux contrats verrouillés sur 36 ou 60 mois, nos forfaits B2B fonctionnent avec une période initiale de 3 mois puis sont résiliables à tout moment avec un simple préavis de 30 jours."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Intervenez-vous physiquement sur site en Corse ou uniquement à distance ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les deux ! 85 % des demandes utilisateurs sont résolues en quelques minutes par télémaintenance chiffrée. Pour le matériel, le réseau, le Wi-Fi ou les serveurs/NAS, nous intervenons directement sur site en Corse (Ajaccio, Bastia et régions)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Conservons-nous la propriété de nos mots de passe et accès administrateurs ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, à 100 %. Vous restez propriétaire exclusif de votre infrastructure, de vos licences, de votre nom de domaine et d'un dossier technique complet contenant tous vos accès à jour."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Gérez-vous aussi la liaison avec nos éditeurs de logiciels métiers (comptabilité, médical, caisse) ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Nous assurons l'interface technique avec le support de vos logiciels métiers (prérequis serveurs, bases de données, pare-feu, lecteurs Sesam-Vitale, scanners réseau) pour vous éviter d'être renvoyé d'un interlocuteur à l'autre."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="index.html">
-      <img src="logo-transparent.webp" alt="NovaIT Logo" style="height:42px; width:42px; border-radius:12px; object-fit:contain;">
+      <img src="logo-mark.svg" alt="NovaIT — Infogérance et Cybersécurité Corse" width="42" height="42" style="height:42px; width:42px; object-fit:contain;">
       <div>
-        <div class="brand-name">NovaIT</div>
+        <div class="brand-name">Nova<span style="color:var(--brand);">IT</span></div>
         <div class="brand-sub">Infogérance &amp; Réseaux B2B · Corse</div>
       </div>
     </a>
@@ -24,7 +160,7 @@
       <a href="#contrats">Contrats MSP</a>
       <a href="#projets">Déploiements &amp; Audit</a>
       <a href="#expertise">Expertise</a>
-      <a href="#methode">Méthode</a>
+      <a href="#faq">FAQ</a>
       <a class="nav-cta" href="contact.html">Audit gratuit</a>
     </nav>
   </div>
@@ -33,9 +169,12 @@
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-card">
-        <span class="badge">🛡️ Infogérance B2B en Corse · Ajaccio, Bastia &amp; Télétravail</span>
-        <h1>Maintenance informatique, réseaux &amp; sécurité pour entreprises.</h1>
-        <p>Externalisez la gestion de votre parc informatique en toute sérénité. Supervision proactive 24/7, assistance réactive aux collaborateurs, sauvegardes automatisées et sécurisation réseau adaptés aux TPE, cabinets libéraux et commerces en Corse.</p>
+        <span class="badge">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Infogérance B2B en Corse · Ajaccio, Bastia &amp; Téléassistance
+        </span>
+        <h1>Maintenance informatique, réseaux &amp; cybersécurité pour entreprises.</h1>
+        <p>Externalisez la gestion de votre parc informatique en toute sérénité. Supervision proactive 24/7, assistance réactive aux collaborateurs, sauvegardes 3-2-1 automatisées et sécurisation réseau adaptés aux TPE, cabinets libéraux et PME en Corse.</p>
         <div class="btn-row">
           <a class="btn" href="contact.html?service=Audit+de+parc+gratuit">Demander un audit gratuit →</a>
           <a class="btn-ghost" href="#contrats">Voir les forfaits B2B</a>
@@ -43,30 +182,60 @@
         <div class="tech-pills">
           <span class="tech-pill">Windows &amp; Linux</span>
           <span class="tech-pill">Proxmox &amp; NAS Synology</span>
-          <span class="tech-pill">VLAN &amp; VPN Sécurisé</span>
-          <span class="tech-pill">Pare-feu &amp; SIEM Wazuh</span>
-          <span class="tech-pill">Supervision Zabbix / RMM</span>
+          <span class="tech-pill">VLAN &amp; VPN Chiffré</span>
+          <span class="tech-pill">Pare-feu UTM &amp; SIEM Wazuh</span>
+          <span class="tech-pill">Inventaire GLPI &amp; RMM</span>
         </div>
       </div>
-      <aside class="hero-aside">
+
+      <aside class="hero-aside" aria-label="Aperçu supervision temps réel NovaIT">
         <div>
+          <div class="console-top">
+            <span class="console-label">Supervision MSP · NovaIT</span>
+            <span class="console-live"><span class="pulse-dot"></span> Actif 24/7</span>
+          </div>
           <h2>Continuité d'activité garantie</h2>
-          <p>Ne subissez plus les pannes informatiques ni les pertes de données : nous anticipons les incidents avant qu'ils ne bloquent vos équipes.</p>
+          <p>Nous détectons et corrigeons les anomalies systèmes, disques et sauvegardes avant qu'elles ne bloquent vos équipes.</p>
+          <div class="console-rows">
+            <div class="console-row"><span>Santé Postes &amp; Serveurs</span><strong>✓ 100% Supervisés</strong></div>
+            <div class="console-row"><span>Sauvegardes 3-2-1 Hors-site</span><strong>✓ Chiffrées AES-256</strong></div>
+            <div class="console-row"><span>Cloisonnement VLAN &amp; VPN</span><strong>✓ Protégé</strong></div>
+          </div>
         </div>
         <div class="stats-grid">
           <div class="stat"><span>Infogérance dès</span><strong>29€ /poste</strong></div>
-          <div class="stat"><span>Supervision</span><strong>24/7 Proactive</strong></div>
           <div class="stat"><span>Prise en charge</span><strong>&lt; 4h (SLA)</strong></div>
-          <div class="stat"><span>Audit initial</span><strong>Offert</strong></div>
         </div>
       </aside>
+    </div>
+  </section>
+
+  <!-- Bandeau de crédibilité technique -->
+  <section class="section" style="padding-top: 8px;">
+    <div class="container">
+      <div class="cred-bar">
+        <div>
+          <h3>Une vraie culture de l'administration systèmes &amp; cybersécurité</h3>
+          <p>Contrairement au dépannage grand public improvisé, NovaIT applique les standards de haute disponibilité, de gestion de parc (ITSM/GLPI) et de défense active aux petites et moyennes structures corses.</p>
+        </div>
+        <div class="cred-badges">
+          <div class="cred-pill">
+            <strong>🏆 1ʳᵉ Place Nationale</strong>
+            CTF Cybersécurité Root-Me EDU 2026
+          </div>
+          <div class="cred-pill">
+            <strong>📍 Proximité Corse</strong>
+            Interlocuteur dédié &amp; réactif
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="contrats" class="section">
     <div class="container">
       <div class="sec-head">
-        <h2>Contrats de maintenance récurrents (MSP)</h2>
+        <h2>Contrats de maintenance informatique récurrents (MSP)</h2>
         <p>Des forfaits mensuels clairs et prévisibles par poste ou infrastructure pour sécuriser vos outils de travail au quotidien, sans mauvaise surprise.</p>
       </div>
       <div class="grid-3">
@@ -79,7 +248,7 @@
           </div>
           <p>La surveillance continue pour maintenir vos ordinateurs à jour, rapides et protégés contre les menaces courantes.</p>
           <ul class="scard-list">
-            <li>Supervision santé 24/7 (disques, CPU, RAM)</li>
+            <li>Supervision santé 24/7 (disques SMART, CPU, RAM)</li>
             <li>Mises à jour automatisées OS &amp; logiciels tiers</li>
             <li>Gestion antivirus / EDR &amp; pare-feu poste</li>
             <li>Inventaire matériel et logiciel complet (GLPI)</li>
@@ -137,8 +306,8 @@
   <section id="projets" class="section">
     <div class="container">
       <div class="sec-head">
-        <h2>Prestations ponctuelles &amp; déploiements sur site</h2>
-        <p>Besoin d'une intervention ciblée, d'un audit de sécurité ou de moderniser votre réseau d'entreprise sans contrat mensuel ? Nous intervenons à la carte.</p>
+        <h2>Prestations ponctuelles, réseaux &amp; audits en Corse</h2>
+        <p>Besoin d'une intervention ciblée, d'un audit de cybersécurité ou de moderniser votre réseau d'entreprise à Ajaccio, Bastia ou en région ? Nous intervenons à la carte.</p>
       </div>
       <div class="grid-2">
         <article class="scard">
@@ -151,7 +320,7 @@
           <p>Cartographie complète de votre informatique actuelle pour identifier les failles, les goulots d'étranglement et les risques de perte de données.</p>
           <ul class="scard-list">
             <li>Inventaire complet réseau, Wi-Fi, postes et serveurs</li>
-            <li>Analyse des vulnérabilités exposées &amp; pare-feu</li>
+            <li>Analyse des vulnérabilités exposées, DNS mail &amp; pare-feu</li>
             <li>Vérification des sauvegardes et conformité RGPD</li>
             <li>Remise d'un rapport clair avec plan d'action priorisé</li>
           </ul>
@@ -161,7 +330,7 @@
         </article>
 
         <article class="scard">
-          <span class="scard-tag amber"> Stockage &amp; Continuité</span>
+          <span class="scard-tag amber">Stockage &amp; Continuité</span>
           <h3>Déploiement NAS &amp; Sauvegarde 3-2-1</h3>
           <div class="price-row">
             <div class="price">Dès 350€</div>
@@ -169,7 +338,7 @@
           </div>
           <p>Centralisez et protégez les documents de votre entreprise contre les ransomwares, les pannes matérielles et les sinistres.</p>
           <ul class="scard-list">
-            <li>Installation et configuration NAS (RAID, partages, droits)</li>
+            <li>Installation et configuration NAS Synology (RAID, droits)</li>
             <li>Sauvegarde locale + externalisée chiffrée automatique</li>
             <li>Accès distant sécurisé par VPN pour le télétravail</li>
             <li>Formation rapide de vos collaborateurs</li>
@@ -205,7 +374,7 @@
             <div class="price">65€ /h</div>
             <div class="price-sub">Ou carnet de 10h à 550€</div>
           </div>
-          <p>Dépannage urgent, préparation de nouveaux postes collaborateurs, migration de messagerie ou résolution d'incident réseau.</p>
+          <p>Dépannage urgent, préparation de nouveaux postes collaborateurs, migration de messagerie pro ou résolution d'incident réseau.</p>
           <ul class="scard-list">
             <li>Intervention rapide à distance ou sur site en Corse</li>
             <li>Préparation et déploiement de postes neufs (masterisation)</li>
@@ -228,34 +397,46 @@
       </div>
       <div class="grid-features">
         <div class="feature-card">
-          <span class="feature-icon">📡</span>
+          <div class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
           <h3>Supervision Proactive (RMM)</h3>
-          <p>Détection anticipée de la saturation des disques, de la surchauffe matérielle ou de l'arrêt d'un service critique avant toute interruption de travail.</p>
+          <p>Détection anticipée de la saturation des disques, de l'usure matérielle ou de l'arrêt d'un service critique avant toute interruption de travail.</p>
         </div>
         <div class="feature-card">
-          <span class="feature-icon">🛡️</span>
+          <div class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
           <h3>Cybersécurité Appliquée</h3>
-          <p>Durcissement des systèmes, cloisonnement réseau VLAN, pare-feu périmétrique, accès distants par VPN chiffré et veille active sur les vulnérabilités.</p>
+          <p>Durcissement des systèmes, cloisonnement réseau VLAN, pare-feu périmétrique, accès distants par VPN chiffré et protection anti-usurpation mail.</p>
         </div>
         <div class="feature-card">
-          <span class="feature-icon">💾</span>
+          <div class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
           <h3>Stratégie de Sauvegarde 3-2-1</h3>
           <p>Vos données d'entreprise répliquées localement et hors site de manière chiffrée et immuable pour résister aux ransomwares et sinistres.</p>
         </div>
         <div class="feature-card">
-          <span class="feature-icon">📋</span>
+          <div class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
           <h3>Traçabilité &amp; Gestion de Parc</h3>
-          <p>Chaque équipement, licence, garantie et ticket d'intervention est inventorié et documenté proprement pour une visibilité totale sur votre SI.</p>
+          <p>Chaque équipement, licence, garantie et ticket d'intervention est inventorié sous GLPI et documenté pour une visibilité totale sur votre SI.</p>
         </div>
         <div class="feature-card">
-          <span class="feature-icon">⚡</span>
+          <div class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
           <h3>Interlocuteur Unique en Corse</h3>
-          <p>Pas de centre d'appel anonyme : un technicien systèmes &amp; réseaux dédié qui connaît parfaitement votre infrastructure et intervient sur place si besoin.</p>
+          <p>Pas de centre d'appel anonyme : un technicien systèmes &amp; réseaux dédié qui connaît parfaitement votre infrastructure et intervient sur place.</p>
         </div>
         <div class="feature-card">
-          <span class="feature-icon">🔒</span>
+          <div class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
           <h3>Confidentialité &amp; Souveraineté</h3>
-          <p>Engagement strict de confidentialité sur vos données métiers (cabinets comptables, juridiques, santé, commerces) et respect du RGPD.</p>
+          <p>Engagement strict de secret professionnel sur vos données métiers (cabinets comptables, juridiques, santé, commerces) et conformité RGPD.</p>
         </div>
       </div>
     </div>
@@ -292,21 +473,27 @@
 
       <div class="guarantee-band">
         <div class="guarantee-item">
-          <span class="guarantee-icon">⏱️</span>
+          <div class="guarantee-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
           <div>
             <h4>Engagements de délais (SLA)</h4>
             <p>Prise en compte rapide des incidents critiques sous 4h ouvrées pour minimiser tout arrêt de production.</p>
           </div>
         </div>
         <div class="guarantee-item">
-          <span class="guarantee-icon">🔑</span>
+          <div class="guarantee-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+          </div>
           <div>
             <h4>100% Maître de votre SI</h4>
             <p>Vous conservez l'intégralité de vos accès administrateurs et un dossier d'architecture documenté à jour.</p>
           </div>
         </div>
         <div class="guarantee-item">
-          <span class="guarantee-icon">🤝</span>
+          <div class="guarantee-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
           <div>
             <h4>Budget maîtrisé &amp; transparent</h4>
             <p>Facturation mensuelle fixe ou devis validé à l'avance : zéro dépassement imprévu.</p>
@@ -316,11 +503,47 @@
     </div>
   </section>
 
+  <!-- Section FAQ B2B (Booste la conversion + Rich Snippets Google) -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Questions fréquentes des dirigeants</h2>
+        <p>Tout ce qu'il faut savoir avant d'externaliser la maintenance informatique de votre structure en Corse.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Y a-t-il un engagement de longue durée sur les contrats de maintenance ?</summary>
+          <div class="faq-body">
+            Non. Contrairement aux contrats classiques verrouillés sur 36 ou 60 mois, nos forfaits B2B démarrent par une période initiale de 3 mois pour valider notre collaboration, puis sont résiliables à tout moment avec un simple préavis de 30 jours.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Intervenez-vous physiquement sur site en Corse ou uniquement à distance ?</summary>
+          <div class="faq-body">
+            Les deux ! Environ 85 % des problèmes logiciels et demandes utilisateurs sont résolus en quelques minutes grâce à notre outil de télémaintenance chiffré. Pour toute intervention matérielle, déploiement de serveur/NAS, baie de brassage ou Wi-Fi professionnel, nous intervenons directement dans vos locaux en Corse (Ajaccio, Bastia et régions).
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Conservons-nous la propriété de nos mots de passe et accès administrateurs ?</summary>
+          <div class="faq-body">
+            Oui, intégralement. Vous demeurez propriétaire à 100 % de vos équipements, licences, sauvegardes, noms de domaine et mots de passe administrateurs. Un dossier d'architecture clair vous est remis et tenu à jour.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Gérez-vous la liaison avec nos éditeurs de logiciels métiers (comptabilité, santé, caisse) ?</summary>
+          <div class="faq-body">
+            Tout à fait. Lorsqu'un incident touche votre logiciel métier, votre lecteur Sesam-Vitale, votre copieur réseau ou votre base de données, nous assurons l'interface technique directe avec le support de votre éditeur afin que vous ne soyez jamais baladé entre deux prestataires.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <section class="section">
     <div class="container cta-band">
       <div>
         <h2>Quel est le niveau de sécurité et de fiabilité de votre parc actuel ?</h2>
-        <p>Profitez d'un pré-diagnostic gratuit et sans engagement de votre installation informatique en Corse.</p>
+        <p>Profitez d'un pré-diagnostic gratuit de 30 minutes et sans engagement de votre installation informatique en Corse.</p>
       </div>
       <a class="btn-white" href="contact.html?service=Audit+de+parc+gratuit">Demander mon audit gratuit →</a>
     </div>
