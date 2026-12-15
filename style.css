@@ -204,6 +204,30 @@ h1,h2,h3,h4 { font-family: 'Manrope', sans-serif; line-height: 1.1; }
 .guarantee-item h4 { font-size: 1.05rem; margin-bottom: 4px; color: var(--text); }
 .guarantee-item p { font-size: .9rem; color: var(--muted); line-height: 1.5; }
 
+/* ---- B2B ADDITIONS ---- */
+.scard.popular {
+  border: 2px solid var(--brand);
+  box-shadow: var(--shadow-lg);
+  position: relative;
+}
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.tech-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.tech-pill {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: .82rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.tax-note {
+  margin-top: 18px;
+  font-size: .88rem;
+  color: var(--muted);
+  text-align: center;
+}
+
 /* ---- FOOTER ---- */
 footer { padding: 24px 0 32px; margin-top: 36px; }
 .footer-inner { border-top: 1px solid var(--line); padding-top: 18px; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
@@ -211,7 +235,7 @@ footer { padding: 24px 0 32px; margin-top: 36px; }
 
 /* ---- RESPONSIVE ---- */
 @media (max-width: 960px) {
-  .hero-grid, .grid-3, .contact-layout, .cta-band, .form-row2, .process-grid, .grid-features, .guarantee-band { grid-template-columns: 1fr; }
+  .hero-grid, .grid-3, .grid-2, .contact-layout, .cta-band, .form-row2, .process-grid, .grid-features, .guarantee-band { grid-template-columns: 1fr; }
   .cta-band { flex-direction: column; align-items: flex-start; }
 }
 @media (max-width: 720px) {

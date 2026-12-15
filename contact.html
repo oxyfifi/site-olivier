@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact &amp; Devis | NovaIT · Création de site web en Corse</title>
-  <meta name="description" content="Contactez NovaIT pour votre projet de création ou refonte de site web en Corse. Devis gratuit et personnalisé sous 24h.">
+  <title>Contact &amp; Audit de Parc | NovaIT · Infogérance B2B en Corse</title>
+  <meta name="description" content="Contactez NovaIT pour un audit gratuit de votre parc informatique, un contrat de maintenance B2B, le déploiement d'un réseau ou la sécurisation de vos sauvegardes en Corse.">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/webp" href="logo-transparent.webp">
 </head>
@@ -15,87 +15,109 @@
       <img src="logo-transparent.webp" alt="NovaIT Logo" style="height:42px; width:42px; border-radius:12px; object-fit:contain;">
       <div>
         <div class="brand-name">NovaIT</div>
-        <div class="brand-sub">Création de sites web · Corse</div>
+        <div class="brand-sub">Infogérance &amp; Réseaux B2B · Corse</div>
       </div>
     </a>
     <button class="menu-btn" aria-label="Menu">☰</button>
     <nav class="nav">
       <a href="index.html">Accueil</a>
-      <a href="index.html#offres">Offres</a>
-      <a href="index.html#avantages">Pourquoi NovaIT</a>
-      <a href="index.html#process">Méthode</a>
-      <a href="index.html#tarifs">Tarifs</a>
-      <a class="active nav-cta" href="contact.html">Devis gratuit</a>
+      <a href="index.html#contrats">Contrats MSP</a>
+      <a href="index.html#projets">Déploiements &amp; Audit</a>
+      <a href="index.html#expertise">Expertise</a>
+      <a href="index.html#methode">Méthode</a>
+      <a class="active nav-cta" href="contact.html">Audit gratuit</a>
     </nav>
   </div>
 </header>
 <main>
   <section class="page-hero">
     <div class="container page-hero-inner">
-      <span class="badge">Contact &amp; Devis</span>
-      <h1>Parlons de votre projet web</h1>
-      <p>Vous souhaitez créer un site vitrine, moderniser un site existant ou développer votre présence en ligne ? Décrivez votre activité pour recevoir un devis personnalisé, rapide et sans engagement sous 24h.</p>
+      <span class="badge">Contact B2B &amp; Audit</span>
+      <h1>Sécurisez et fiabilisez votre informatique d'entreprise</h1>
+      <p>Demandez votre pré-audit de parc offert, un devis de contrat d'infogérance sur mesure ou une intervention sur votre infrastructure système &amp; réseau en Corse. Réponse rapide sous 24h ouvrées.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="container contact-layout">
       <div class="form-card">
-        <h2>Formulaire de contact &amp; devis</h2>
+        <h2>Demande d'audit ou de devis B2B</h2>
         <form action="https://formspree.io/f/xwpdojpy" method="POST">
           <div class="form-row2">
             <div class="form-group">
-              <label for="nom">Nom complet</label>
-              <input id="nom" type="text" name="nom" placeholder="Votre nom ou entreprise" required>
+              <label for="entreprise">Entreprise / Structure</label>
+              <input id="entreprise" type="text" name="entreprise" placeholder="Nom de votre société ou cabinet" required>
             </div>
             <div class="form-group">
-              <label for="email">Adresse email</label>
-              <input id="email" type="email" name="email" placeholder="votre.email@exemple.fr" required>
+              <label for="nom">Nom &amp; Fonction</label>
+              <input id="nom" type="text" name="nom" placeholder="Ex : Jean Rossi, Gérant" required>
+            </div>
+          </div>
+          <div class="form-row2">
+            <div class="form-group">
+              <label for="email">Email professionnel</label>
+              <input id="email" type="email" name="email" placeholder="contact@entreprise.fr" required>
+            </div>
+            <div class="form-group">
+              <label for="telephone">Téléphone direct</label>
+              <input id="telephone" type="tel" name="telephone" placeholder="06 00 00 00 00" required>
+            </div>
+          </div>
+          <div class="form-row2">
+            <div class="form-group">
+              <label for="parc">Taille du parc informatique</label>
+              <select id="parc" name="taille_parc">
+                <option value="1 à 4 postes">1 à 4 postes</option>
+                <option value="5 à 10 postes">5 à 10 postes</option>
+                <option value="11 à 25 postes">11 à 25 postes</option>
+                <option value="Plus de 25 postes / Multi-sites">Plus de 25 postes / Multi-sites</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="service">Prestation souhaitée</label>
+              <select id="service" name="service" required>
+                <option value="">Choisir un besoin</option>
+                <option value="Audit de parc gratuit">Pré-audit de parc gratuit</option>
+                <option value="Contrat Essentiel Parc (29€/poste)">Contrat Essentiel Parc (29€/poste/mois)</option>
+                <option value="Contrat Sérénité Pro (49€/poste)">Contrat Sérénité Pro (49€/poste/mois)</option>
+                <option value="Option Infrastructure (Serveur/NAS/Réseau)">Infogérance Serveur / NAS / Réseau (89€/mois)</option>
+                <option value="Audit Infrastructure & Cybersécurité (390€)">Audit complet Infra &amp; Cybersécurité (390€)</option>
+                <option value="Déploiement NAS & Sauvegardes">Déploiement NAS &amp; Sauvegardes 3-2-1</option>
+                <option value="Architecture Réseau / Wi-Fi Pro">Architecture Réseau / VLAN / Wi-Fi Pro / VPN</option>
+                <option value="Intervention ponctuelle / Carnet d'heures">Intervention ponctuelle (65€/h) ou Carnet 10h</option>
+              </select>
             </div>
           </div>
           <div class="form-group">
-            <label for="telephone">Téléphone (facultatif)</label>
-            <input id="telephone" type="tel" name="telephone" placeholder="06 00 00 00 00">
-          </div>
-          <div class="form-group">
-            <label for="service">Type de projet</label>
-            <select id="service" name="service" required>
-              <option value="">Choisir un type de projet</option>
-              <option value="Site Vitrine Essentiel (390€)">Site Vitrine Essentiel (390€)</option>
-              <option value="Site Vitrine Sur Mesure (dès 690€)">Site Vitrine Sur Mesure (dès 690€)</option>
-              <option value="Refonte de site web (dès 490€)">Refonte de site web (dès 490€)</option>
-              <option value="Autre projet web">Autre projet web spécifique</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="message">Description de votre projet</label>
-            <textarea id="message" name="message" placeholder="Décrivez votre entreprise, vos services, le nombre de pages souhaité ou toute référence qui vous plaît..."></textarea>
+            <label for="message">Contexte &amp; besoins</label>
+            <textarea id="message" name="message" placeholder="Décrivez brièvement votre installation actuelle (nombre de PC/Mac, présence d'un serveur ou NAS, problématiques réseau, sauvegardes, urgence...)"></textarea>
           </div>
 
           <!-- Case RGPD obligatoire -->
           <div class="rgpd-consent">
             <label>
               <input type="checkbox" name="rgpd" required>
-              J'accepte que mes données (nom, email, téléphone, message) soient utilisées par
-              Cesari Olivier pour traiter ma demande, conformément à la
+              J'accepte que mes coordonnées professionnelles soient utilisées par
+              Cesari Olivier (NovaIT) pour traiter ma demande commerciale, conformément à la
               <a href="/politique-confidentialite.html" target="_blank">politique de confidentialité</a>.
             </label>
           </div>
 
-          <button class="btn" type="submit" style="width:100%; justify-content:center;">Envoyer ma demande de devis →</button>
+          <button class="btn" type="submit" style="width:100%; justify-content:center;">Envoyer ma demande professionnelle →</button>
         </form>
       </div>
       <aside class="tips-card">
-        <h3>Pour un devis rapide &amp; précis</h3>
+        <h3>Ce que comprend le pré-audit offert</h3>
         <ul class="tip-list">
-          <li><strong>Votre activité :</strong> votre secteur, vos prestations clés et votre cible</li>
-          <li><strong>Vos contenus :</strong> disposez-vous déjà d'un logo, de textes ou de photos ?</li>
-          <li><strong>Vos délais :</strong> date souhaitée pour la mise en ligne de votre site</li>
+          <li><strong>État du parc :</strong> évaluation de l'âge, de la santé et des mises à jour de vos postes</li>
+          <li><strong>Continuité &amp; Sauvegardes :</strong> vérification de votre capacité à récupérer vos données en cas de panne ou ransomware</li>
+          <li><strong>Réseau &amp; Sécurité :</strong> contrôle de la segmentation Wi-Fi/LAN, pare-feu et accès distants</li>
+          <li><strong>Chiffrage clair :</strong> proposition sur mesure adaptée à votre structure sans aucun engagement</li>
         </ul>
-        <span class="info-pill">✓ Devis gratuit sous 24h</span>
-        <span class="info-pill">✓ Sans engagement</span>
-        <span class="info-pill">✓ Interlocuteur en Corse</span>
-        <span class="info-pill">✓ Code 100% propriétaire</span>
+        <span class="info-pill">✓ Réponse sous 24h ouvrées</span>
+        <span class="info-pill">✓ Confidentialité garantie</span>
+        <span class="info-pill">✓ Intervention Corse &amp; Distance</span>
+        <span class="info-pill">✓ Devis net sans surprise</span>
       </aside>
     </div>
   </section>
@@ -106,7 +128,7 @@
       <a href="/mentions-legales.html">Mentions légales</a> ·
       <a href="/politique-confidentialite.html">Politique de confidentialité</a>
     </p>
-    <p>Création de sites internet sur mesure</p>
+    <p>Infogérance, Systèmes, Réseaux &amp; Cybersécurité B2B</p>
   </div>
 </footer>
 <script>
