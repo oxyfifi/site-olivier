@@ -132,6 +132,19 @@ h1,h2,h3,h4 { font-family: 'Manrope', sans-serif; line-height: 1.1; }
 .tip-list li::before { content: '→'; position: absolute; left: 0; color: var(--brand); font-weight: 700; }
 .info-pill { display: inline-flex; align-items: center; gap: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 7px 12px; font-size: .86rem; font-weight: 600; color: var(--muted); margin-right: 8px; margin-bottom: 6px; }
 
+.nav a.nav-support {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1.5px solid var(--line);
+  color: var(--text);
+  padding: 7px 14px;
+}
+.nav a.nav-support:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+  background: var(--surface);
+}
 .nav a.nav-cta {
   background: var(--brand);
   color: #fff;
